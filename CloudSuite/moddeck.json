@@ -1,0 +1,270 @@
+{
+  "minModDeckVersion": "1.2.0",
+  "name": {
+    "zh-cn": "CloudSuite · 大型舰队优化",
+    "en": "CloudSuite · Fleet Performance"
+  },
+  "description": {
+    "zh-cn": "单人生涯测试版。除细线刷新间隔外，修改后需重启。",
+    "en": "Single-player beta. Restart except for line refresh interval."
+  },
+  "icon": "icon.png",
+  "restartRequired": true,
+  "options": [
+    {
+      "key": "enabled",
+      "group": {
+        "zh-cn": "基础优化",
+        "en": "Core"
+      },
+      "label": {
+        "zh-cn": "启用 CloudSuite",
+        "en": "Enable CloudSuite"
+      },
+      "description": {
+        "zh-cn": "关闭后重启，停止安装所有功能补丁。",
+        "en": "Restart to apply. Off skips all feature patches."
+      },
+      "kind": "bool",
+      "default": true
+    },
+    {
+      "key": "crew",
+      "group": {
+        "zh-cn": "基础优化",
+        "en": "Core"
+      },
+      "label": {
+        "zh-cn": "船员与交易调度",
+        "en": "Crew and trade dispatch"
+      },
+      "description": {
+        "zh-cn": "减少稳定岗位和重复运输的派工检查。部分任务会稍后重试。",
+        "en": "Reduces repeated staffing and freight checks. May delay retries."
+      },
+      "kind": "bool",
+      "default": true,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "logistics",
+      "group": {
+        "zh-cn": "基础优化",
+        "en": "Core"
+      },
+      "label": {
+        "zh-cn": "仓库与物资配送",
+        "en": "Warehouse and supply"
+      },
+      "description": {
+        "zh-cn": "缓存资源来源，减少空仓格搜索。影响玩家和 NPC。",
+        "en": "Caches supply lookups and skips empty searches for players and NPCs."
+      },
+      "kind": "bool",
+      "default": true,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "build",
+      "group": {
+        "zh-cn": "基础优化",
+        "en": "Core"
+      },
+      "label": {
+        "zh-cn": "建造与拆除检查",
+        "en": "Construction checks"
+      },
+      "description": {
+        "zh-cn": "复用局部就绪判断，无相关任务时跳过底层遍历。",
+        "en": "Reuses local readiness checks and skips empty underlying searches."
+      },
+      "kind": "bool",
+      "default": true,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "parts",
+      "group": {
+        "zh-cn": "基础优化",
+        "en": "Core"
+      },
+      "label": {
+        "zh-cn": "蓝图状态读取",
+        "en": "Blueprint updates"
+      },
+      "description": {
+        "zh-cn": "复用读取委托，保持实时状态更新。",
+        "en": "Reuses delegates while reading live state."
+      },
+      "kind": "bool",
+      "default": true,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "exchange",
+      "group": {
+        "zh-cn": "热管理",
+        "en": "Thermal systems"
+      },
+      "label": {
+        "zh-cn": "换热器缓存",
+        "en": "Heat exchanger cache"
+      },
+      "description": {
+        "zh-cn": "缓存覆盖格并简化零热量更新，部分换热特效可能消失。",
+        "en": "Caches covered cells. Some exchange effects may disappear."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "glowOff",
+      "group": {
+        "zh-cn": "热管理",
+        "en": "Thermal systems"
+      },
+      "label": {
+        "zh-cn": "关闭热管和换热器发光",
+        "en": "Suppress heat glow"
+      },
+      "description": {
+        "zh-cn": "隐藏部分热管与换热器发光。",
+        "en": "Hides glow on supported pipes and exchangers."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "network",
+      "group": {
+        "zh-cn": "热管理",
+        "en": "Thermal systems"
+      },
+      "label": {
+        "zh-cn": "热网均摊散热（改变玩法）",
+        "en": "Network cooling (gameplay)"
+      },
+      "description": {
+        "zh-cn": "按热网每 0.5 游戏秒分摊。保留喷流伤害与遮挡。",
+        "en": "Shares cooling every 0.5 sim seconds. Exhaust damage and obstruction remain."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "steamOff",
+      "group": {
+        "zh-cn": "热管理",
+        "en": "Thermal systems"
+      },
+      "label": {
+        "zh-cn": "关闭散热器蒸汽",
+        "en": "Suppress radiator steam"
+      },
+      "description": {
+        "zh-cn": "也可能关闭喷气音效。",
+        "en": "May suppress exhaust audio too."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true",
+        "network": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "beam",
+      "group": {
+        "zh-cn": "工程臂",
+        "en": "Manipulator beams"
+      },
+      "label": {
+        "zh-cn": "工程臂直连（可穿敌盾）",
+        "en": "Direct beams (bypass hostile shields)"
+      },
+      "description": {
+        "zh-cn": "所有阵营生效。细线替代原特效和声音，不改变武器光束。",
+        "en": "All factions. Thin lines replace beam effects and audio. Weapons unaffected."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    },
+    {
+      "key": "beamInterval",
+      "group": {
+        "zh-cn": "工程臂",
+        "en": "Manipulator beams"
+      },
+      "label": {
+        "zh-cn": "细线刷新间隔",
+        "en": "Line refresh interval"
+      },
+      "description": {
+        "zh-cn": "应用后即时生效。仅影响细线显示。",
+        "en": "Live after Apply. Visual only."
+      },
+      "kind": "number",
+      "default": 100,
+      "when": {
+        "enabled": "true",
+        "beam": "true"
+      },
+      "whenMode": "disable",
+      "min": 50,
+      "max": 500,
+      "step": 50,
+      "unit": "ms",
+      "restartRequired": false
+    },
+    {
+      "key": "profiler",
+      "group": {
+        "zh-cn": "诊断",
+        "en": "Diagnostics"
+      },
+      "label": {
+        "zh-cn": "详细性能分析",
+        "en": "Detailed profiler"
+      },
+      "description": {
+        "zh-cn": "会增加开销并记录舰名等数据，分享前检查日志。",
+        "en": "Adds overhead and may log ship names. Review before sharing."
+      },
+      "kind": "bool",
+      "default": false,
+      "when": {
+        "enabled": "true"
+      },
+      "whenMode": "disable"
+    }
+  ]
+}

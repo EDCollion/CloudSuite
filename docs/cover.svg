@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#09182d"/>
+<circle cx="256" cy="200" r="162" fill="#102741" stroke="#204667" stroke-width="2"/>
+<path d="M190 301 H139 A67 67 0 0 1 135 167 A110 110 0 0 1 345 151 A76 76 0 0 1 366 301 H311" fill="none" stroke="#e4f7ff" stroke-width="19"/>
+<path fill="#39edcb" d="M129 240 L373 128 L227 346 L230 261 L310 185 L213 246 Z"/>
+<path stroke="#39edcb" stroke-width="6" d="M89 457 H423"/>
+<text x="256" y="424" font-family="DejaVu Sans" font-weight="bold" font-size="64" text-anchor="middle" fill="#e4f7ff">CloudSuite</text>
+</svg>

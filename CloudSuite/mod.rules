@@ -1,0 +1,8 @@
+ID = cloudsuite.performance
+Name = "CloudSuite · Fleet Performance / 大型舰队优化"
+Version = "0.9.0"
+Author = "坠云阁主"
+CompatibleGameVersions = ["0.30.5a"]
+ModifiesGameplay = true
+Logo = "icon.png"
+Description = "Single-player beta for large fleets. Requires YAML. Optional settings via ModDeck 1.2.0. Remove standalone Cloud modules first. AI-assisted development (ChatGPT).\n\n单人生涯测试版。优化船员、物流、建造与蓝图状态读取。需要 YAML，可通过 ModDeck 1.2.0 配置。请先移除旧版独立模块。ChatGPT 参与开发与文档编写。"
