@@ -40,4 +40,9 @@ ModDeck 中的总开关默认开启。除细线刷新间隔外，改动均需重
 
 GameBin 应包含原始 Cosmoteer.dll 和 HalflingCore.dll。HarmonyPath 指向实际 0Harmony.dll。脚本在 refs 生成仅供编译的引用副本，输出 CloudSuite/CloudSuite.dll。不要把 refs 放进游戏或发布包。目标游戏程序集 MVID 为 fd7c0bba-64d3-40b4-a571-bf8b34eb4277。升级游戏后需重新检查补丁签名和行为。
 
-作者 · 坠云阁主。ChatGPT 参与设计、编码、测试分析及文档编写。独立模块经过单人生涯实测，整合版已在独立测试进程检查配置解析和补丁注册，仍需游戏内验证。
+作者 · 坠云阁主。
+整合版已通过单人生涯模式实测，包括大规模跨船物资转移、ModDeck 全功能配置及运行期间的光束刷新间隔调整。多人游戏兼容性尚未验证。
+
+AI Disclosure / AI 使用声明
+本模组采用 AI 辅助开发。作者负责优化思路、算法逻辑设计、游戏行为分析、压力测试及实际效果验收。大部分代码实现、编译调试与性能日志分析由 OpenAI ChatGPT 完成。模组运行期间不使用任何生成式 AI 服务。
+This mod was developed with AI assistance. The author was responsible for optimization strategies, algorithm design, gameplay analysis, stress testing and in-game validation. Most of the implementation, compilation, debugging and performance log analysis was performed by OpenAI ChatGPT. No generative AI services are used at runtime.
